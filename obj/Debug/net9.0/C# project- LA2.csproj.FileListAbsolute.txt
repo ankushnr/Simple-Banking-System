@@ -1,0 +1,28 @@
+D:\Kush\VS CODE FILES\C#\C# project- LA2\bin\Debug\net9.0\C# project- LA2.exe
+D:\Kush\VS CODE FILES\C#\C# project- LA2\bin\Debug\net9.0\C# project- LA2.deps.json
+D:\Kush\VS CODE FILES\C#\C# project- LA2\bin\Debug\net9.0\C# project- LA2.runtimeconfig.json
+D:\Kush\VS CODE FILES\C#\C# project- LA2\bin\Debug\net9.0\C# project- LA2.dll
+D:\Kush\VS CODE FILES\C#\C# project- LA2\bin\Debug\net9.0\C# project- LA2.pdb
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\C# project- LA2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\C# project- LA2.AssemblyInfoInputs.cache
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\C# project- LA2.AssemblyInfo.cs
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\C# project- LA2.csproj.CoreCompileInputs.cache
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\C# project- LA2.dll
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\refint\C# project- LA2.dll
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\C# project- LA2.pdb
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\C# project- LA2.genruntimeconfig.cache
+D:\Kush\VS CODE FILES\C#\C# project- LA2\obj\Debug\net9.0\ref\C# project- LA2.dll
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\bin\Debug\net9.0\C# project- LA2.exe
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\bin\Debug\net9.0\C# project- LA2.deps.json
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\bin\Debug\net9.0\C# project- LA2.runtimeconfig.json
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\bin\Debug\net9.0\C# project- LA2.dll
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\bin\Debug\net9.0\C# project- LA2.pdb
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\C# project- LA2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\C# project- LA2.AssemblyInfoInputs.cache
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\C# project- LA2.AssemblyInfo.cs
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\C# project- LA2.csproj.CoreCompileInputs.cache
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\C# project- LA2.dll
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\refint\C# project- LA2.dll
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\C# project- LA2.pdb
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\C# project- LA2.genruntimeconfig.cache
+D:\Kush\VS CODE FILES\C#\C#Project_LA2\obj\Debug\net9.0\ref\C# project- LA2.dll
